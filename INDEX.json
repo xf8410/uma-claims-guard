@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-14T07:35:19.091Z",
+ "generated": "2026-12-14T08:54:25.720Z",
  "docs": [
   {
    "file": "ASTC_CPU_DECODER_PLAN.md",
@@ -12,6 +12,12 @@
    "lines": 46,
    "bytes": 2142,
    "title": "ASTC 6×6 在本机被驱动拒绝（实测结论）"
+  },
+  {
+   "file": "CI_RESOURCE_ALLOCATION.md",
+   "lines": 54,
+   "bytes": 5894,
+   "title": "安卓资源重下：CI 分配表（2026-12-14）"
   },
   {
    "file": "HANDOFF.md",
