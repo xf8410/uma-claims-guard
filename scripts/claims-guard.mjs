@@ -336,7 +336,7 @@ export async function checkStandalone(root, cfg, opts = {}) {
           for (const rel of rows.keys()) if (!expected.has(rel)) errs.push(`CODE_INDEX 生成块多登: ${rel}`);
         }
       }
-      if (opts.online) {
+      if (opts.online && cfg.onlineBlobCheck !== false) {
         const blobPaths = [...ct.matchAll(/github\.com\/xf8410\/uma-offline\/blob\/main\/([^\s)]+)/g)].map((m) => m[1]);
         if (blobPaths.length) {
           const tree = await fetchUmaOfflineTree();
