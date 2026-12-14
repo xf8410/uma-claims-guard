@@ -1,0 +1,29 @@
+{
+ "generated": "2026-12-14T07:35:19.091Z",
+ "docs": [
+  {
+   "file": "ASTC_CPU_DECODER_PLAN.md",
+   "lines": 76,
+   "bytes": 3887,
+   "title": "长久路线：引擎内置 ASTC CPU 解码器"
+  },
+  {
+   "file": "ASTC_DEVICE_LIMIT.md",
+   "lines": 46,
+   "bytes": 2142,
+   "title": "ASTC 6×6 在本机被驱动拒绝（实测结论）"
+  },
+  {
+   "file": "HANDOFF.md",
+   "lines": 77,
+   "bytes": 5037,
+   "title": "交接文档（2026-12-14 15:00）"
+  },
+  {
+   "file": "REVERIFY_20261214.md",
+   "lines": 53,
+   "bytes": 4801,
+   "title": "复验报告（2026-12-14）— 对 HANDOFF.md 的独立核查"
+  }
+ ]
+}
