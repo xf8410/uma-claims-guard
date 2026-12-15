@@ -26,6 +26,7 @@
 | TrainingSystem（覆盖事件恢复后） | [`engine/src/game/TrainingSystem.kt`](https://github.com/xf8410/uma-offline/blob/main/engine/src/game/TrainingSystem.kt) | `trainingsystem-overwrite-incident` |
 | CriMask | [`engine/src/format/CriMask.kt`](https://github.com/xf8410/uma-offline/blob/main/engine/src/format/CriMask.kt) | `cri-mask-32-32` |
 | USM MPEG-1 组帧 | [`tools/usm_mpeg1.js`](https://github.com/xf8410/uma-offline/blob/main/tools/usm_mpeg1.js) | `usm-mpeg1-framing-600-659` |
+| 安卓 assetbundle 抽样验证（platform/Texture2D 枚举） | [`ci/android/verify_samples.mjs`](https://github.com/xf8410/uma-offline/blob/main/ci/android/verify_samples.mjs) | `android-branch-texture-format` |
 
 ## 本仓文档入口
 

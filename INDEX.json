@@ -1,11 +1,23 @@
 {
- "generated": "2026-12-14T08:54:25.720Z",
+ "generated": "2026-12-15T00:04:30.206Z",
  "docs": [
+  {
+   "file": "ANDROID_BRANCH_TEX_20261215.md",
+   "lines": 124,
+   "bytes": 9535,
+   "title": "安卓 assetbundle 分支抽样验证（2026-12-15）"
+  },
   {
    "file": "ASTC_CPU_DECODER_PLAN.md",
    "lines": 76,
    "bytes": 3887,
    "title": "长久路线：引擎内置 ASTC CPU 解码器"
+  },
+  {
+   "file": "ASTC_DECODER_STATE_20261215.md",
+   "lines": 52,
+   "bytes": 3503,
+   "title": "ASTC CPU 解码现状复核（2026-12-15 最新 main）"
   },
   {
    "file": "ASTC_DEVICE_LIMIT.md",
